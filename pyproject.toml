@@ -1,0 +1,17 @@
+[project]
+name = "snk-graph-code"
+version = "0.1.0"
+description = "Compute principal minors and plot the graph G_M^{5,3}."
+requires-python = ">=3.9"
+
+dependencies = [
+    "numpy",
+    "networkx",
+    "matplotlib",
+]
+
+[project.scripts]
+snk-minors = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "utils"]
