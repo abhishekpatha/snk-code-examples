@@ -9,6 +9,8 @@ from utils import (
     build_graph_from_minors,
     print_graph_console,
     draw_graph,
+    numerical_rank,
+    construct_V_M
 )
 
 
@@ -69,6 +71,10 @@ def main():
         raise ValueError("Input matrix must be square.")
 
     n = A.shape[0]
+    V_M, variable_pairs, block_information = construct_V_M(A)
+    print("Shape of V_M:", V_M.shape)
+    print("Rank of V_M:", numerical_rank(V_M))
+    print("Nullity of V_M:", V_M.shape[1] - numerical_rank(V_M))
 
     if args.size_of_principal_submatrix is None:
         ks = [3, 4]
@@ -105,6 +111,7 @@ def main():
             show=not args.no_show,
             save_path=args.save_graph,
         )
+
 
 
 if __name__ == "__main__":
