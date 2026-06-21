@@ -90,7 +90,7 @@ d_3[I \cap J] > 0.
 The vertex \(I\) is colored red if
 
 \[
-d_4[I] > 0,
+d_4[I] < 0,
 \]
 
 and blue if
