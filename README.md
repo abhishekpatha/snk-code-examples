@@ -11,6 +11,7 @@ This repository computes principal minors of a square matrix and optionally buil
 ├── utils.py
 ├── pyproject.toml
 ├── requirements.txt
+├── mathematica_files/
 ├── examples/
 └── counter_examples/
 ```
